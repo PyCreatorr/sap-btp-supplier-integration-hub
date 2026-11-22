@@ -1,0 +1,23 @@
+{
+  "name": "supplier-a-modern",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Modern supplier mock API for SAP Integration Suite portfolio scenarios",
+  "main": "src/server.js",
+  "scripts": {    
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/db.js",
+    "tunnel": "cloudflared tunnel --url http://localhost:4101"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}

@@ -1,0 +1,27 @@
+flowchart TB
+    subgraph Local["Local application"]
+        UI["Fiori Elements"]
+        Proxy["Node.js dispatch proxy"]
+        UI -->|"POST orderIds"| Proxy
+    end
+    subgraph SAP["Real SAP BTP services"]
+        RAP["ABAP RAP · PurchaseOrders"]
+        subgraph IS["SAP Integration Suite"]
+            F1["Purchase Order to Supplier"]
+            Q["JMS · SUPPLIER_B_QUEUE"]
+            F2["Supplier B Processor"]
+            F1 -->|"Enqueue"| Q
+            Q -->|"Consume"| F2
+        end
+    end
+    subgraph Simulators["Simulated supplier APIs"]
+        A["Supplier A · Node.js / PostgreSQL"]
+        B["Supplier B · Node.js / SQLite"]
+    end
+    UI <-->|"OData V4 CRUD"| RAP
+    Proxy -->|"Authenticated HTTP"| F1
+    F1 <-->|"OData V4 GET / PATCH"| RAP
+    F1 <-->|"HTTP / JSON"| A
+    F2 <-->|"HTTP / XML"| B
+    F2 -->|"OData V4 confirmation PATCH"| RAP
+    %% Both iFlows reference the SC_SupplierIntegration_Common script collection.

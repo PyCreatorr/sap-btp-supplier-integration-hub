@@ -1,0 +1,37 @@
+# Dependencies, builds, coverage and generated runtime resources
+node_modules/
+/dist/
+/build/
+/coverage/
+.nyc_output/
+/resources/
+/test-resources/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Logs, local IDE configuration and operating-system files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Generator metadata and temporary notes
+.appGenInfo.json
+temp.txt

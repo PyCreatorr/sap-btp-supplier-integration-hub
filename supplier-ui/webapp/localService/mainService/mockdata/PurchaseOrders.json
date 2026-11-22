@@ -1,0 +1,80 @@
+[
+        
+        {
+            "OrderId": "450000001",
+            "Supplier": "SUPPLIER_A",
+            "Material": "MAT-100",
+            "Quantity": 500,
+            "DeliveryDate": "2026-09-20",
+            "IntegrationStatus": "NEW",
+            "SupplierOrderId": "",
+            "ConfirmedDeliveryDate": null,
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000002",
+            "Supplier": "SUPPLIER_B",
+            "Material": "MAT-100",
+            "Quantity": 250,
+            "DeliveryDate": "2026-09-19",
+            "IntegrationStatus": "REJECTED",
+            "SupplierOrderId": "",
+            "ConfirmedDeliveryDate": null,
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000003",
+            "Supplier": "SUPPLIER_A",
+            "Material": "MAT-100",
+            "Quantity": 100,
+            "DeliveryDate": "2026-09-18",
+            "IntegrationStatus": "NEW",
+            "SupplierOrderId": "",
+            "ConfirmedDeliveryDate": null,
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000004",
+            "Supplier": "SUPPLIER_B",
+            "Material": "MAT-600",
+            "Quantity": 110,
+            "DeliveryDate": "2026-09-15",
+            "IntegrationStatus": "ACCEPTED",
+            "SupplierOrderId": "18",
+            "ConfirmedDeliveryDate": "2026-10-16",
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000005",
+            "Supplier": "SUPPLIER_A",
+            "Material": "MAT-100",
+            "Quantity": 130,
+            "DeliveryDate": "2026-10-22",
+            "IntegrationStatus": "ACCEPTED",
+            "SupplierOrderId": "1",
+            "ConfirmedDeliveryDate": "2026-10-22",
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000006",
+            "Supplier": "SUPPLIER_B",
+            "Material": "MAT-200",
+            "Quantity": 100,
+            "DeliveryDate": "2026-10-13",
+            "IntegrationStatus": "ACCEPTED",
+            "SupplierOrderId": "17",
+            "ConfirmedDeliveryDate": "2026-10-16",
+            "SAP__Messages": []
+        },
+        {
+            "OrderId": "450000007",
+            "Supplier": "SUPPLIER_B",
+            "Material": "MAT-400",
+            "Quantity": 600,
+            "DeliveryDate": "2026-10-13",
+            "IntegrationStatus": "ACCEPTED",
+            "SupplierOrderId": "19",
+            "ConfirmedDeliveryDate": "2026-10-16",
+            "SAP__Messages": []
+        }
+]

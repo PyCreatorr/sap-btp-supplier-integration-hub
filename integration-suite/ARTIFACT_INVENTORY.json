@@ -1,0 +1,318 @@
+{
+  "source_archive": "21. SAP Integration Portfolio_supplier_b_condition_order_correction(2).zip",
+  "included_export": "exports/SupplierIntegrationHub.zip",
+  "source_archive_sha256": "f892b58391c4a3b499f34299581c5c2eaf92c36668e04ccd2fb5975fd5c27d69",
+  "archive_preservation": "Byte-for-byte copy; no re-export or version change",
+  "artifacts": [
+    {
+      "name": "Purchase Order to Supplier",
+      "type": "IntegrationFlow",
+      "version": "1.0.2.13",
+      "source_package_entry": "4381f4c1423c4092a461bcde20ff975b_content",
+      "original_nested_archive_sha256": "1e80872162a7e6061b4ca456767b3fc691b51b621897065427600655413357fe",
+      "directory": "artifacts/purchase-order-to-supplier",
+      "file_count": 32,
+      "files": [
+        {
+          "path": "artifacts/purchase-order-to-supplier/.project",
+          "size_bytes": 498,
+          "sha256": "25a7bb35baec8d3fe34c6680d0b6fc3a209735b110c33d22deaadc74bc8690bd"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/META-INF/MANIFEST.MF",
+          "size_bytes": 2217,
+          "sha256": "0c2a83269b35e8fa7f39b631c06231029493b13cedfbe5f9473f4b42682b8d67"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/parameters.prop",
+          "size_bytes": 581,
+          "sha256": "5a363448eb6efe19d3b969676de49f80b029e767ae8c4b3f56a0fc04d735ce76"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/parameters.propdef",
+          "size_bytes": 2389,
+          "sha256": "d8c64bdd925e55fb0f46e7fccb5d185a7b115cd766359ddf25c7a8750b1774fe"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/scenarioflows/integrationflow/Purchase Order to Supplier.iflw",
+          "size_bytes": 88527,
+          "sha256": "c78412754f5d79a15a787dc7e5fb051fe587d9ef4539a7a6387b0296fe5de000"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script1.groovy",
+          "size_bytes": 1513,
+          "sha256": "eac9e8c0dc980d7dff72323f046e4eae6fdc8a99fd039a044299dfe68bc50d3b"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script10.groovy",
+          "size_bytes": 2401,
+          "sha256": "ae62c71ddeb2869992722e2658ff398df2d08e52c94e39a3a9e80f881a2b82ee"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script11.groovy",
+          "size_bytes": 1545,
+          "sha256": "949882022e88f202fab10dc9c5597cc295014a3af8a54c024f51c4e24fef216c"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script12.groovy",
+          "size_bytes": 1818,
+          "sha256": "03dd467e0cee96ff292d7f1fb8cc030fcee3b233c14cae2eab0e31abbafbb02e"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script13.groovy",
+          "size_bytes": 1416,
+          "sha256": "4a71a69e13bac3c37978d8f165670058d60ba04e89ec4a9ee68d016b0bab3a4e"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script14.groovy",
+          "size_bytes": 1789,
+          "sha256": "8c97bc4d787303186db30ac21460716ffa174e637ba730359bcb9a3d0b0ec23c"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script15.groovy",
+          "size_bytes": 1367,
+          "sha256": "d074e8fe347e1d69c14a06aaf6a90f8811d32d8312edf6c3ab4e9af4beaae5fb"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script16.groovy",
+          "size_bytes": 2738,
+          "sha256": "f8ebd11778a7dc384bbfe228d1f2286bc708205e998ea9610208e43dbed01faf"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script2.groovy",
+          "size_bytes": 1330,
+          "sha256": "78c9bd4fde0485bd8635b0f3843503b536734ff15e9b25ae68fdd3dc53f4061a"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script3.groovy",
+          "size_bytes": 2616,
+          "sha256": "fe507ca81c5a96d2349c30ffae26ea5286a688ca01e32506b025d5be883afd39"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script4.groovy",
+          "size_bytes": 2480,
+          "sha256": "16044f0ae7af7261f3ee9d474a92b561f8fa46591f7a353c926b9c4e7969b847"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script5.groovy",
+          "size_bytes": 1954,
+          "sha256": "1d4bcde2a85648474c763abc3eb6d55c91477db036d1c4fe19b5661af5de1fcd"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script6.groovy",
+          "size_bytes": 1160,
+          "sha256": "ee323439c1595d89b3d7a52750a4c4603b139356af5be29aff1a2d95de702127"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script7.groovy",
+          "size_bytes": 1390,
+          "sha256": "bbb6da52f6573c1023cbebf6532e3848cd4e84272ed7809daa580c0941967121"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script8.groovy",
+          "size_bytes": 1492,
+          "sha256": "555b1348b05acbbb51ca2fb9adc9e994d51d9304fa227aad77ea2dad2e9b4c78"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/script9.groovy",
+          "size_bytes": 3340,
+          "sha256": "10cac5f36fd9e67169fe9c6fba3ee5a78bcf8827ea8b7c6491540ffbfd30985e"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script1.groovy",
+          "size_bytes": 1032,
+          "sha256": "df0a6c5ba0c4d66369890cba84d953a703723d4174a103060c67eba1b299fcb6"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script10.groovy",
+          "size_bytes": 2509,
+          "sha256": "a053f0bd6e781f8234896d6478c701fbe483cccc37e350a8492fe53d000bd758"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script13.groovy",
+          "size_bytes": 1525,
+          "sha256": "81cb4d558d465c9252b1ef7375ddc7bce12b124aec55d49959b90cabb7bb8cfa"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script14.groovy",
+          "size_bytes": 2633,
+          "sha256": "aa4b63816d7bf5ba4cffa497ab3edd24807b92bedb7bb50c60cc6f68f9f29054"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script15.groovy",
+          "size_bytes": 2129,
+          "sha256": "509bb9cc265790a765d8c3642e6880144b3fe40bc741f05f6e6f1ba6311c2270"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script16.groovy",
+          "size_bytes": 3200,
+          "sha256": "755af58a3c4bc00330017a9a246add6a5b1ccc1e8b460be0281c541809e8c45a"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script2.groovy",
+          "size_bytes": 1357,
+          "sha256": "1b040c91240c6bda491fd4c13067e7201b0f9e33bf9efb86f8b95525cafa218d"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script3.groovy",
+          "size_bytes": 2030,
+          "sha256": "c14aaef93d1d91a9836535b4d048b9d3b1d3c11f1b16af4e7193aff41cdb7540"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script4.groovy",
+          "size_bytes": 1752,
+          "sha256": "404746fb1b7020db0341851fc0da99269b857577f41f9370ded4bb6e8785f14a"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script8.groovy",
+          "size_bytes": 1601,
+          "sha256": "594ba3013a9930b8bd9c4ffde16ae238c96ab33796510c90ea762300d20590eb"
+        },
+        {
+          "path": "artifacts/purchase-order-to-supplier/src/main/resources/script/v2/script9.groovy",
+          "size_bytes": 3449,
+          "sha256": "60a6bcd97993041230c94b1e026088c509e6be219eb45046000ca914a964051f"
+        }
+      ]
+    },
+    {
+      "name": "Supplier B Processor",
+      "type": "IntegrationFlow",
+      "version": "1.0.17",
+      "source_package_entry": "3bf3aecc49214bcf8a54a38ecfd25715_content",
+      "original_nested_archive_sha256": "546cc7cc77739eb4599c1a788bcbc835b9afa6eccddcd3c2306c16f4e0ae5cb9",
+      "directory": "artifacts/supplier-b-processor",
+      "file_count": 17,
+      "files": [
+        {
+          "path": "artifacts/supplier-b-processor/.project",
+          "size_bytes": 492,
+          "sha256": "1dacaaf31eea5edc5182996bbafe322df14e60c3b3fbcd92090d43726d3ac2d8"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/META-INF/MANIFEST.MF",
+          "size_bytes": 2190,
+          "sha256": "07590d33b8878afb00c28ea7d0a4b18d667d63d7414171723061a79197aac44e"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/parameters.prop",
+          "size_bytes": 483,
+          "sha256": "1dcc5deeaa50beb29a95a931a01502743416bb62b07ae1f422735616e5384d5c"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/parameters.propdef",
+          "size_bytes": 2125,
+          "sha256": "210b8a1f19e489aefbaad7a00f200bad3c335ce94373c28340f56556e1f35c1d"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/scenarioflows/integrationflow/Supplier B Processor.iflw",
+          "size_bytes": 84414,
+          "sha256": "3e0ac4dfa0397642bd82da899a2022437c16dc6ca0752c42c9ab4b5e2326e268"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script1.groovy",
+          "size_bytes": 1632,
+          "sha256": "4a0d46e0422f097e16808f97df8236000cd491041cf4eee5522a58dfa23a89eb"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script2.groovy",
+          "size_bytes": 1091,
+          "sha256": "6c1415e9856ce078f214eb933aeca8e6e156b424e0ab4e60fc48eaa8e7d979de"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script3.groovy",
+          "size_bytes": 1630,
+          "sha256": "a963912e8570d79effc1ebd6455a0867277c53d179127992649b4a15fa8d7dae"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script4.groovy",
+          "size_bytes": 3081,
+          "sha256": "9a12d8f80b75c57b0da324b929998b414d22b74fc004c4905118300e0bff50ad"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script5.groovy",
+          "size_bytes": 735,
+          "sha256": "144e9f12490f8e274e0b4b8e7dd5e216c7a640d59240744f581619a7188d0414"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script6.groovy",
+          "size_bytes": 1651,
+          "sha256": "bf487994c990f939f673c89d74fe6cca0d18ddafd36071980f0b8593f5cf6e7b"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/script7.groovy",
+          "size_bytes": 1070,
+          "sha256": "40210b43f7b807cdd7b635d70fcdc4774449507c65aabc6a160fffada8437b57"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/v2/script1.groovy",
+          "size_bytes": 1741,
+          "sha256": "8b6b6006a2f8ef31c48a9f032dd1b7cd8cebcd8c14dac31ea18ff610822d1be0"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/v2/script3.groovy",
+          "size_bytes": 2101,
+          "sha256": "d7cd73f523e86b9d0bb7b71addb6b2be205e040ecec697436fd6d9f3753cebb3"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/v2/script4.groovy",
+          "size_bytes": 3189,
+          "sha256": "81f00bbdfbca6dd4ad43ef211fcda1b70303f31a79af3209a66035301d689f5c"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/v2/script5.groovy",
+          "size_bytes": 844,
+          "sha256": "bac105a8573fd1930cfbf69184d6850259e281fb1ca945e5fd5ec7eec3a73b7e"
+        },
+        {
+          "path": "artifacts/supplier-b-processor/src/main/resources/script/v2/script6.groovy",
+          "size_bytes": 1863,
+          "sha256": "a3c789f4b71f6250e2b628cb79123d6b08f8ce25207c4fb49739e0721f0d32de"
+        }
+      ]
+    },
+    {
+      "name": "SC_SupplierIntegration_Common",
+      "type": "ScriptCollection",
+      "version": "1.0.2.5",
+      "source_package_entry": "61f6e3cdfe0343aca5ef082c4c3bb510_content",
+      "original_nested_archive_sha256": "f1fe46fcdb284c371b4e66386cec788b4225c8ce5e8842c0313c7bafcdbcc649",
+      "directory": "artifacts/sc-supplierintegration-common",
+      "file_count": 4,
+      "files": [
+        {
+          "path": "artifacts/sc-supplierintegration-common/.project",
+          "size_bytes": 501,
+          "sha256": "32d15085e984b23a4a1b81eac156dde9fa4388d1899d9ade030a751a96ae7cce"
+        },
+        {
+          "path": "artifacts/sc-supplierintegration-common/META-INF/MANIFEST.MF",
+          "size_bytes": 540,
+          "sha256": "4f524006c9a50346e914ba029843b3a19a84093a130f4f4506472f35def2e6d7"
+        },
+        {
+          "path": "artifacts/sc-supplierintegration-common/src/main/resources/script/v2/AddMplBusinessIdentifiers.groovy",
+          "size_bytes": 937,
+          "sha256": "d50c8646bcb7f625a1c40ebdb790306043cd92417f76aad6a37168b4232f73e8"
+        },
+        {
+          "path": "artifacts/sc-supplierintegration-common/src/main/resources/script/v2/PrepareAbapPatchRequest_groovy.groovy",
+          "size_bytes": 2704,
+          "sha256": "eaa43bf4d3833a3d14b4c0d4fe2beef0960facded78fa3b00c37e9a56fd94ed9"
+        }
+      ]
+    }
+  ],
+  "reference_documents": [
+    {
+      "path": "docs/reference/SAP_Supplier_Integration_Architecture_Overview.pdf",
+      "size_bytes": 137139,
+      "sha256": "9b26bfc2cc55661dd5a35f6be9495244bf5bf9720a47ee222b72d1ace85300d4"
+    },
+    {
+      "path": "docs/reference/SAP_Supplier_Integration_Demo_Technical_Documentation.pdf",
+      "size_bytes": 195690,
+      "sha256": "84704aabb352e5ed0de2e1dbad3b86d6624db35fedad6984b6c3a2f93880fc15"
+    }
+  ]
+}

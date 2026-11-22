@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1170" viewBox="0 0 1600 1170" role="img" aria-labelledby="title description">
+<title id="title">Supplier Integration Hub architecture</title>
+<desc id="description">The local Fiori Elements application reads and maintains purchase orders through ABAP RAP OData V4. It dispatches selected order IDs through a local Node.js proxy to the Purchase Order to Supplier integration flow. Supplier A is called directly using HTTP and JSON. Supplier B is queued through JMS and processed by Supplier B Processor using HTTP and XML. Both integration flows update RAP with supplier confirmations. The external supplier APIs are Node.js simulators, backed by PostgreSQL and SQLite. Both flows depend on the shared SC_SupplierIntegration_Common script collection.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#a8c8dc" stroke-width="1.5" stroke-linejoin="round"/></marker>
+  <marker id="cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#63d6ee" stroke-width="1.5" stroke-linejoin="round"/></marker>
+  <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#75d7ac" stroke-width="1.5" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1170" fill="#090f18"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M60 53H102" stroke="#63d6ee" stroke-width="4" stroke-linecap="round"/>
+<text x="118" y="59" font-size="16" fill="#91afc4" font-weight="700" text-anchor="start" letter-spacing="2">SAP BTP  /  PROJECT ARCHITECTURE</text>
+<text x="60" y="114" font-size="46" fill="#ffffff" font-weight="700" text-anchor="start">Supplier Integration Hub</text>
+<text x="60" y="155" font-size="24" fill="#a9bfce" font-weight="400" text-anchor="start">One dispatch workflow for JSON and XML supplier APIs</text>
+<rect x="430" y="428" width="650" height="520" rx="18" fill="#0c1723" stroke="#2d465a" stroke-width="1.5"/>
+<rect x="1120" y="428" width="440" height="520" rx="18" fill="#10151f" stroke="#334151" stroke-width="1.5"/>
+<text x="470" y="465" font-size="18" fill="#89ddef" font-weight="700" text-anchor="start" letter-spacing="1.2">SAP INTEGRATION SUITE</text>
+<text x="1160" y="465" font-size="17" fill="#c9d8e6" font-weight="700" text-anchor="start" letter-spacing="0.9">SIMULATED SUPPLIER APIs</text>
+<rect x="60" y="230" width="300" height="130" rx="12" fill="#111d2c" stroke="#567083" stroke-width="1.6"/>
+<text x="84" y="258" font-size="14" fill="#83a7bf" font-weight="700" text-anchor="start" letter-spacing="1.2">LOCAL APPLICATION</text>
+<text x="84" y="293" font-size="29" fill="#ffffff" font-weight="700" text-anchor="start">Fiori Elements</text>
+<text x="84" y="324" font-size="19" fill="#c3d3df" font-weight="400" text-anchor="start">List Report · Object Page</text>
+<text x="84" y="347" font-size="15" fill="#8eabba" font-weight="400" text-anchor="start">supplier-ui/</text>
+<rect x="780" y="230" width="300" height="130" rx="12" fill="#111d2c" stroke="#567083" stroke-width="1.6"/>
+<text x="804" y="258" font-size="14" fill="#83a7bf" font-weight="700" text-anchor="start" letter-spacing="1.1">LOCAL NODE.JS PROXY</text>
+<text x="804" y="293" font-size="29" fill="#ffffff" font-weight="700" text-anchor="start">Dispatch Proxy</text>
+<text x="804" y="324" font-size="19" fill="#c3d3df" font-weight="400" text-anchor="start">POST /api/dispatch</text>
+<text x="804" y="347" font-size="15" fill="#8eabba" font-weight="400" text-anchor="start">supplier-proxy/ · :3001</text>
+<rect x="60" y="500" width="300" height="180" rx="12" fill="#111e2d" stroke="#85afc7" stroke-width="1.6"/>
+<text x="84" y="530" font-size="13" fill="#89ddef" font-weight="700" text-anchor="start" letter-spacing="0.7">SAP BTP ABAP ENVIRONMENT</text>
+<text x="84" y="566" font-size="31" fill="#ffffff" font-weight="700" text-anchor="start">ABAP RAP</text>
+<text x="84" y="598" font-size="18" fill="#d1dfeb" font-weight="400" text-anchor="start">PurchaseOrders · OData V4</text>
+<text x="84" y="628" font-size="18" fill="#a9bfce" font-weight="400" text-anchor="start">Business rules + persistence</text>
+<text x="84" y="655" font-size="17" fill="#a9bfce" font-weight="400" text-anchor="start">Status + supplier confirmation</text>
+<rect x="470" y="500" width="550" height="130" rx="12" fill="#142337" stroke="#6d9cb7" stroke-width="1.6"/>
+<text x="494" y="530" font-size="14" fill="#83cfe5" font-weight="700" text-anchor="start" letter-spacing="1.5">IFLOW 1</text>
+<text x="494" y="567" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start">Purchase Order to Supplier</text>
+<text x="494" y="599" font-size="20" fill="#c3d3df" font-weight="400" text-anchor="start">Read RAP orders · route by supplier</text>
+<rect x="470" y="775" width="200" height="135" rx="12" fill="#132b35" stroke="#63b9ce" stroke-width="1.6"/>
+<text x="490" y="808" font-size="17" fill="#9ce7f5" font-weight="700" text-anchor="start" letter-spacing="0.7">JMS QUEUE</text>
+<text x="490" y="844" font-size="14" fill="#dceff5" font-weight="700" text-anchor="start">SUPPLIER_B_QUEUE</text>
+<text x="490" y="876" font-size="16" fill="#b7d4df" font-weight="400" text-anchor="start">Asynchronous delivery</text>
+<rect x="730" y="775" width="290" height="135" rx="12" fill="#142337" stroke="#6d9cb7" stroke-width="1.6"/>
+<text x="752" y="805" font-size="14" fill="#83cfe5" font-weight="700" text-anchor="start" letter-spacing="1.5">IFLOW 2</text>
+<text x="752" y="840" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">Supplier B Processor</text>
+<text x="752" y="874" font-size="18" fill="#c3d3df" font-weight="400" text-anchor="start">JSON ↔ XML · normalize</text>
+<rect x="1160" y="500" width="360" height="130" rx="12" fill="#18212e" stroke="#667b8d" stroke-width="1.6"/>
+<text x="1184" y="530" font-size="14" fill="#b1c8d9" font-weight="700" text-anchor="start" letter-spacing="1.5">SUPPLIER A</text>
+<text x="1184" y="567" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start">REST / JSON</text>
+<text x="1184" y="599" font-size="19" fill="#c3d3df" font-weight="400" text-anchor="start">Node.js · PostgreSQL · :4101</text>
+<rect x="1160" y="775" width="360" height="135" rx="12" fill="#18212e" stroke="#667b8d" stroke-width="1.6"/>
+<text x="1184" y="805" font-size="14" fill="#b1c8d9" font-weight="700" text-anchor="start" letter-spacing="1.5">SUPPLIER B</text>
+<text x="1184" y="842" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start">HTTP / XML</text>
+<text x="1184" y="875" font-size="19" fill="#c3d3df" font-weight="400" text-anchor="start">Node.js · SQLite · :4102</text>
+<path d="M360 290H780" fill="none" stroke="#63d6ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cyan)"/>
+<text x="565" y="269" font-size="20" fill="#b8eaf3" font-weight="400" text-anchor="middle">POST · selected order IDs</text>
+<path d="M930 360V500" fill="none" stroke="#63d6ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cyan)"/>
+<text x="948" y="393" font-size="18" fill="#b8eaf3" font-weight="400" text-anchor="start">Authenticated HTTP</text>
+<text x="948" y="417" font-size="16" fill="#8fb7c8" font-weight="400" text-anchor="start">Dispatch request</text>
+<path d="M210 360V500" fill="none" stroke="#a8c8dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="228" y="413" font-size="19" fill="#b8c9d7" font-weight="400" text-anchor="start">OData V4</text>
+<text x="228" y="436" font-size="19" fill="#b8c9d7" font-weight="400" text-anchor="start">CRUD</text>
+<path d="M360 573H470" fill="none" stroke="#a8c8dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="415" y="551" font-size="15" fill="#b8c9d7" font-weight="400" text-anchor="middle">GET / PATCH</text>
+<path d="M1020 567H1160" fill="none" stroke="#a8c8dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="1090" y="543" font-size="16" fill="#b8c9d7" font-weight="400" text-anchor="middle">HTTP / JSON</text>
+<path d="M570 630V775" fill="none" stroke="#63d6ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cyan)"/>
+<text x="588" y="695" font-size="19" fill="#b8eaf3" font-weight="400" text-anchor="start">Enqueue</text>
+<path d="M670 842H730" fill="none" stroke="#63d6ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cyan)"/>
+<path d="M1020 842H1160" fill="none" stroke="#a8c8dc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="1090" y="817" font-size="16" fill="#b8c9d7" font-weight="400" text-anchor="middle">HTTP / XML</text>
+<path d="M875 910V1019Q875 1034 860 1034H225Q210 1034 210 1019V680" fill="none" stroke="#75d7ac" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<text x="548" y="999" font-size="21" fill="#9ae7c2" font-weight="400" text-anchor="middle">OData V4 PATCH</text>
+<text x="548" y="1023" font-size="17" fill="#b1d6c6" font-weight="400" text-anchor="middle">Status · supplier order ID · confirmed delivery date</text>
+<path d="M60 1085H1540" stroke="#2b3f52" stroke-width="1.2"/>
+<text x="60" y="1118" font-size="18" fill="#dbe8f1" font-weight="700" text-anchor="start">Shared scripts</text>
+<text x="200" y="1118" font-size="18" fill="#9ed1e3" font-weight="400" text-anchor="start">SC_SupplierIntegration_Common</text>
+<text x="518" y="1118" font-size="18" fill="#8fa9ba" font-weight="400" text-anchor="start">Used by both iFlows</text>
+<text x="1540" y="1118" font-size="17" fill="#8fa9ba" font-weight="400" text-anchor="end">Real SAP services · simulated external suppliers</text>
+</g></svg>

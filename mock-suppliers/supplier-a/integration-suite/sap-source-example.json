@@ -1,0 +1,7 @@
+{
+  "PurchaseOrder": "450000001",
+  "Supplier": "SUPPLIER_A",
+  "Material": "MAT-100",
+  "OrderQuantity": 500,
+  "DeliveryDate": "2026-09-15"
+}

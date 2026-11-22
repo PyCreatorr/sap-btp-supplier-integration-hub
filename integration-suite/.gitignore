@@ -1,0 +1,23 @@
+# Local configuration and credential material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*service-key*.json
+*credentials*.json
+
+# Local tooling and generated output
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+logs/
+tmp/
+temp/
+
+# Keep SAP bundle metadata and the committed import package.
+# In particular, artifacts/**/.project is part of the original SAP artifacts.

@@ -1,0 +1,5 @@
+#Tue Oct 13 15:10:07 UTC 2026
+'ABAP_RAP_API_URL=https\://6449ad14-b137-4a27-8017-6421c2c4f0b0.abap.us10.hana.ondemand.com/sap/opu/odata4/sap/zapi_tp_supplier_o4/srvd_a2x/sap/zapi_tp_supplier/0001
+ABAP_RAP_API_URL=https\://6449ad14-b137-4a27-8017-6421c2c4f0b0.abap.us10.hana.ondemand.com/sap/opu/odata4/sap/zapi_tp_supplier_o4/srvd_a2x/sap/zapi_tp_supplier/0001
+SupplierB_API_URL=https\://oral-trades-ending-stuart.trycloudflare.com/legacy/orders
+SupplierB_JMS_QUEUE=SUPPLIER_B_QUEUE

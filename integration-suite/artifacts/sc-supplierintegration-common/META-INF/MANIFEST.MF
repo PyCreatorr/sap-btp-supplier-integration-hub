@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: SC_SupplierIntegration_Common
+Bundle-SymbolicName: SC_SupplierIntegration_Common
+Bundle-Version: 1.0.2.5
+SAP-BundleType: ScriptCollection
+SAP-NodeType: IFLMAP
+Import-Package: org.osgi.framework
+Provide-Capability: scriptcollection.SC_SupplierIntegration_Common;versi
+ on:Version="1.0.2.5"
+Origin-Bundle-Name: SC_SupplierIntegration_Common
+Origin-Bundle-SymbolicName: SC_SupplierIntegration_Common
+Origin-Bundle-Version: 1.0.2.4
+Origin-ModifiedDate: 1790589609641
+

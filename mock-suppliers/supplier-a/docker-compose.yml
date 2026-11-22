@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: supplier-a-postgres
+    environment:
+      POSTGRES_DB: supplier_a
+      POSTGRES_USER: supplier_a
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "5433:5432"
+    volumes:
+      - supplier_a_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supplier_a -d supplier_a"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  supplier_a_data:
